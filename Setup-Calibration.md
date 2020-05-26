@@ -1,4 +1,4 @@
-**The contents of this page is only applicable to the contents of this repo! I do not guarantee compatibility with other forks.**
+**The contents of this page is only applicable to the firmware found in this repo! I do not guarantee compatibility with other forks.**
 
 This page assumes your controller is already assembled, wired, and you have correctly installed Teensyduino per the `README`. Please do so now!
 
@@ -12,7 +12,7 @@ Upload the code following the instructions in the `README`.
 
 ### Confirming the IR LEDs
 
-On one side of the touchpad (it could be left or right depending on which direction your leds are wired), you will see six LEDs lit in red and green. The green LED will scroll one at a time, cycling through all six. This corresponds to the IR LED that is enabled currently. Use a phone camera (or other camera without an IR filter) to example the IR leds on the left side of the controller. They should be lighting up one at a time, from bottom top top, in a purple-ish color. 
+On one side of the touchpad (it could be left or right depending on which direction your leds are wired), you will see six LEDs lit in red and green. The green LED will scroll one at a time, cycling through all six. This corresponds to the IR LED that is enabled currently. Use a phone camera (or other camera without an IR filter) to examine the IR leds on the left side of the controller. They should be lighting up one at a time, from bottom top top, in a purple-ish color. 
 
 If they do not light up, or they light up in the wrong order, you will need to verify your wiring.
 
