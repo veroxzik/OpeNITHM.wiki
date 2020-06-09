@@ -62,4 +62,4 @@ To ease assembly, the repo contains PCBs to wire up the air sensors.
 
 They are **optional!** Wiring by hand is possible, as shown below:
 
-[[images/airsensor_wiring.png]]
+[[images/airsensor_wiring.jpg]]
